@@ -1,4 +1,4 @@
-# My  Portfolio
+# My Portfolio
 
 A personal static portfolio website built for the MCC HUE Cloud & DevOps final project and automatically deployed using GitHub Actions and GitHub Pages.
 
